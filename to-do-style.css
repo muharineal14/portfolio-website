@@ -1,0 +1,123 @@
+:root {
+    --bg: #14171c;
+    --card: #1c2129;
+    --accent: #5eead4;
+    --text: #e7ebf0;
+    --muted: #8892a0;
+    --danger: #f47174;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 60px 20px;
+    margin: 0;
+  }
+
+  .app {
+    width: 100%;
+    max-width: 420px;
+  }
+
+  h1 {
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+    letter-spacing: 0.5px;
+  }
+
+  .input-row {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+
+  input[type="text"] {
+    flex: 1;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #2a3038;
+    background: var(--card);
+    color: var(--text);
+    font-size: 0.95rem;
+  }
+
+  input[type="text"]:focus {
+    outline: 2px solid var(--accent);
+    outline-offset: 1px;
+  }
+
+  button {
+    padding: 10px 16px;
+    border-radius: 8px;
+    border: none;
+    background: var(--accent);
+    color: #0a0c0f;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  button:hover { opacity: 0.9; }
+
+  .filters {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 16px;
+  }
+
+  .filters button {
+    background: var(--card);
+    color: var(--muted);
+    font-weight: 500;
+    padding: 6px 12px;
+    font-size: 0.85rem;
+  }
+
+  .filters button.active {
+    background: var(--accent);
+    color: #0a0c0f;
+  }
+
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--card);
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+  }
+
+  li span {
+    flex: 1;
+    word-break: break-word;
+  }
+
+  li.completed span {
+    text-decoration: line-through;
+    color: var(--muted);
+  }
+
+  li .delete-btn {
+    background: none;
+    color: var(--danger);
+    font-size: 1.1rem;
+    padding: 2px 8px;
+  }
+
+  .empty-state {
+    color: var(--muted);
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9rem;
+  }

@@ -8,7 +8,10 @@
 <body>
 
 <div class="app">
-  <h1>To-Do List</h1>
+  <div class="app-header">
+    <h1>To-Do List</h1>
+    <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">☀️ Light</button>
+  </div>
 
   <div class="input-row">
     <input type="text" id="taskInput" placeholder="What needs doing?">
@@ -50,6 +53,25 @@
   const addBtn = document.getElementById("addBtn");
   const taskList = document.getElementById("taskList");
   const filterButtons = document.querySelectorAll(".filter-btn");
+  const themeToggle = document.getElementById("themeToggle");
+
+  function applyTheme(theme) {
+    document.documentElement.setAttribute("data-theme", theme);
+    const isLight = theme === "light";
+    themeToggle.textContent = isLight ? "🌙 Dark" : "☀️ Light";
+    themeToggle.setAttribute("aria-pressed", String(isLight));
+    localStorage.setItem("theme", theme);
+  }
+
+  const savedTheme = localStorage.getItem("theme");
+  const prefersLight = window.matchMedia("(prefers-color-scheme: light)").matches;
+  const initialTheme = savedTheme || (prefersLight ? "light" : "dark");
+  applyTheme(initialTheme);
+
+  themeToggle.addEventListener("click", () => {
+    const nextTheme = document.documentElement.getAttribute("data-theme") === "light" ? "dark" : "light";
+    applyTheme(nextTheme);
+  });
 
   // ---------- STAGE 3 & 4: CAPTURE INPUT, ADD TO ARRAY ----------
   function addTask() {

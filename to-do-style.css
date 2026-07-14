@@ -5,6 +5,17 @@
     --text: #e7ebf0;
     --muted: #8892a0;
     --danger: #f47174;
+    --border: #2a3038;
+  }
+
+  :root[data-theme="light"] {
+    --bg: #f4f7fb;
+    --card: #ffffff;
+    --accent: #14b8a6;
+    --text: #172033;
+    --muted: #667085;
+    --danger: #d14343;
+    --border: #d9e2ec;
   }
 
   * { box-sizing: border-box; }
@@ -17,6 +28,8 @@
     justify-content: center;
     padding: 60px 20px;
     margin: 0;
+    min-height: 100vh;
+    transition: background 0.2s ease, color 0.2s ease;
   }
 
   .app {
@@ -24,10 +37,26 @@
     max-width: 420px;
   }
 
+  .app-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 12px;
+  }
+
   h1 {
     font-size: 1.4rem;
-    margin-bottom: 20px;
+    margin: 0;
     letter-spacing: 0.5px;
+  }
+
+  .theme-toggle {
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--text);
+    padding: 8px 10px;
+    font-size: 0.9rem;
   }
 
   .input-row {
@@ -40,7 +69,7 @@
     flex: 1;
     padding: 10px 12px;
     border-radius: 8px;
-    border: 1px solid #2a3038;
+    border: 1px solid var(--border);
     background: var(--card);
     color: var(--text);
     font-size: 0.95rem;

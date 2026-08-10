@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GeeksforGeeks TechCon</title>
+
+    <style>
+        .main{
+            /* justify-content: center; */
+            background-color: gainsboro;
+            height: 1000px            
+        }
+        .head{
+            background-color: rgb(39, 156, 39);
+            padding: 10px;
+            text-align: center;
+            color: white;
+  
+        }
+        .nav-bar{
+            justify-content: center;
+            gap: 50px;
+            padding: 2px 10px ;
+            display: flex;
+            background-color: rgb(41, 39, 39);
+            height: 50px;
+            align-items: center;
+        }
+        a{
+            text-decoration: none;
+            color: white;
+        }
+        .navigation li{
+            list-style: none;
+        }
+        .body{
+            max-width: 900px;
+            margin: 0 auto;
+           
+            
+        }
+        .about, .schedule{
+            width: 600px;
+            background-color: white;
+            margin: 10px 100px 10px 100px ;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            transition: box-shadow 0.3s ease;
+        }
+        table, th, td{
+            border: 1px solid rgb(172, 166, 166);
+            border-collapse: collapse;
+            padding: 10px;
+
+        }
+        th{
+            text-align: left;
+            background-color: rgb(207, 201, 201);
+            color: black;
+        }
+        td{
+            color: rgb(44, 40, 40);
+        }
+        .about h2, .schedule h2{
+            color: rgb(34, 113, 231);
+        }
+
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="header">
+
+            <div class="head">
+                <h1>Welcome to GeeksforGeeks TechCon 2025</h1>
+                <p>The Ultimate Technology and Programming Conference</p>
+
+            </div>
+                
+            <div class="nav-bar">
+                <a href="">About</a>|
+                <a href="">Schedule</a>|
+                <a href="">Speakers</a>|
+                <a href="">Contact</a>
+            </div>
+        </div>
+
+        <div class="body">
+            <div class="about">
+                <h2>About the Event</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt ut sequi natus, enim possimus non repudiandae, delectus eos accusantium blanditiis cum facilis dolor ab est ducimus nihil quas architecto provident.</p>
+            </div>
+
+
+            <div class="schedule">
+                <h2>Event Schedule</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Time</th>
+                            <th>Session</th>
+                            <th>Contest</th>
+                        </tr>
+                    
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>9:00AM</td>
+                            <td>Opening Prayer</td>
+                            <td>GeeksforGeeks Coding Platform</td>
+                        </tr>
+                    
+                        <tr>
+                            <td>10:00AM</td>
+                            <td>Understanding AI and Machine Learning</td>
+                            <td>Mr. Arvind Kumar</td>
+                        </tr>
+
+                        <tr>
+                            <td>1:00PM</td>
+                            <td>Lunch Break</td>
+                            <td>-</td>
+                        </tr>
+
+                        <tr>
+                            <td>2:00PM</td>
+                            <td>Exploring the Future of Cloud Computing</td>
+                            <td>Ms. neha Gupta</td>
+                        </tr>
+
+                 
+                    </tbody>
+                </table>
+            </div>
+
+
+        </div>
+
+        
+
+        
+    </div>
+</body>
+</html>
